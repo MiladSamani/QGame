@@ -1,10 +1,13 @@
 package entity
 
+import "time"
+
 type Game struct {
 	ID           uint
 	QuestionsIDs []uint
-	Players      []Player
+	PlayersIDs   []uint
 	CategoryID   uint
+	StartTime    time.Time
 }
 
 type Player struct {
